@@ -1,0 +1,1 @@
+I learned a decent deal about this kind of stuff in the last semester; the division between network and host IDs, the use of CIDR notation, how to subnet and how to calculate subnets. 
