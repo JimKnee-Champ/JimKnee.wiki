@@ -1,0 +1,1 @@
+The default gateway is the router a system uses to access networks outside of its own, or ones it doesnt know the names or locations of. its like the google of a network, the first place you go if youre unsure of something. 
