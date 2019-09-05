@@ -51,4 +51,5 @@ Em1: lan
 All info was inputted correctly, but due to being logged in on multiple accounts at once, it was too slow to operate. Shutting down and repowering the VM allowed the search for the 10.0.5.2 ip to function and finish the assignment. 
 Tracert - h (#) (domain name) = trace the route to the domain via a maximum of (#) hops. 
 
-Derp-cc - instructor github
+confusion: the firewall itself, its interface and method of interaction, were all very perplexing to start out with. i can see why it would be constructed that way, as its needed to do so much more than just what we've accomplished so far, but it can still feel daunting to someone who doesn't know their way around it. 
+
