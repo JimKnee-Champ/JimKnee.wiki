@@ -1,0 +1,1 @@
+Creating users, setting permissions for them, and especially adding or setting them to groups was surprisingly difficult and confusing. 
