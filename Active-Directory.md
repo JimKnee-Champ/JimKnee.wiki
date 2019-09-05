@@ -1,0 +1,1 @@
+The way things are grouped together and given permissions. 
