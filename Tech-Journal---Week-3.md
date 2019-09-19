@@ -17,8 +17,6 @@ Interface name: ens192
 
 Desired settings:
 
-Setting
-Value
 IP Address and Netmask 10.0.5.3/24
 
 Gateway 10.0.5.2
