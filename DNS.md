@@ -1,5 +1,5 @@
 Domain name Server. 
-
+https://github.com/BigMike-Champ/Tech_Journal/wiki/Quiz-Guide
 The root is the dot at the end of every thing you type into the search bar (www.google.com.)
 DNS for most of internet : 8.8.8.8, google.
 Queries 8.8.8.8, the resolving name server.
